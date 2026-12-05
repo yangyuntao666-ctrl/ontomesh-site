@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yangyuntao666-ctrl.github.io/ontomesh-site/sitemap-index.xml
